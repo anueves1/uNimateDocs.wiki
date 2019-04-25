@@ -1,8 +1,8 @@
-# Welcome to the USpring Wiki!
+# Welcome to the _USpring_ Wiki!
 
-**Note :** ​The system is still in development it is possible that some component changes.
+**Note :** ​The system is still in active development, so the documentation may not be perfectly up to date.
 
 ## Content : 
 
-1.  [Out Of The Box]()
+1.  [Setup]()
 2.  [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
