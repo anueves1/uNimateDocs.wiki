@@ -1,6 +1,6 @@
 # Welcome to the _USpring_ Wiki!
 
-It is important to understand that this system only contains a framework that allows the simple usage of springs in game, it is not designed to be used out of the box, but meant to help you in your game creation endeavor!
+It is important to understand that this system only contains a framework that allows the simple usage of springs in game, it is not designed to be used out of the box, but meant to help you in your Game Programming endeavor!
 
 That said, we have provided some samples for you to look at, you can find the in the **Samples** folder inside the asset, enjoy!
 
