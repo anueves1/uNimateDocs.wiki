@@ -6,4 +6,4 @@ Here you will find some of the basic tutorials that will teach you how to work w
 
 This tutorial shows you the most basic thing that the system can do, creating a spring and applying a constant velocity to it, we also explore some of the issues that might arise when first using the system.
 
-You can find the video [here.]()
+You can find the video [here]().
