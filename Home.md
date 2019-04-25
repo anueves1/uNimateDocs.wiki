@@ -4,5 +4,5 @@
 
 ## Content : 
 
-1.  [Out of the box]()
+1.  [Out Of The Box]()
 2.  [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
