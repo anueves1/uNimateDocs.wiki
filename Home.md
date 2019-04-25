@@ -1,4 +1,4 @@
-# Welcome to the _USpring_ Wiki!
+# Welcome to the _USpring_ Wiki !
 
 It is important to understand that this system only contains a framework that allows the simple usage of springs in game, it is not designed to be used out of the box, but meant to help you in your Game Programming endeavor!
 
@@ -10,6 +10,7 @@ That said, we have provided some samples for you to look at, you can find the in
 
 ## Content : 
 1.  [Installation & Basic Info](https://github.com/anueves1/USpringDocs/wiki/Setup)
+2.  [Who is this for?](https://github.com/anueves1/USpringDocs/wiki/WhoIsThisFor?)
 2.  [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
 
 ## Components : 
