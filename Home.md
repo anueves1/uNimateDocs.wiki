@@ -13,7 +13,7 @@ That said, we have provided some samples for you to look at, you can find the in
 2.  [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
 
 ## Components : 
-1. [Rotator]()
-2. [Translator]()
-3. [Scaler]()
-4. [Transform Copy]()
+1. [Rotator](https://github.com/anueves1/USpringDocs/wiki/Rotator)
+2. [Translator](https://github.com/anueves1/USpringDocs/wiki/Translator)
+3. [Scaler](https://github.com/anueves1/USpringDocs/wiki/Scaler)
+4. [Transform Copy](https://github.com/anueves1/USpringDocs/wiki/TransformCopy)
