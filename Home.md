@@ -9,12 +9,13 @@ That said, we have provided some samples for you to look at, you can find the in
 **Note :** Each component of the system has its own Wiki page full of information and tips about it.
 
 ## Content : 
-1.  [Installation & Basic Info](https://github.com/anueves1/USpringDocs/wiki/Setup)
-2.  [Who is this for?](https://github.com/anueves1/USpringDocs/wiki/Who-is-this-for-%3F)
-4.  [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
+*   [Overview](https://github.com/anueves1/USpringDocs/wiki/Overview)
+*   [Who is this for?](https://github.com/anueves1/USpringDocs/wiki/Who-is-this-for-%3F)
+*   [Installation & Basic Info](https://github.com/anueves1/USpringDocs/wiki/Setup)
+*   [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
 
 ## Components : 
-1. [Rotator](https://github.com/anueves1/USpringDocs/wiki/Rotator)
-2. [Translator](https://github.com/anueves1/USpringDocs/wiki/Translator)
-3. [Scaler](https://github.com/anueves1/USpringDocs/wiki/Scaler)
-4. [Transform Copy](https://github.com/anueves1/USpringDocs/wiki/TransformCopy)
+*  [Rotator](https://github.com/anueves1/USpringDocs/wiki/Rotator)
+*  [Translator](https://github.com/anueves1/USpringDocs/wiki/Translator)
+*  [Scaler](https://github.com/anueves1/USpringDocs/wiki/Scaler)
+*  [Transform Copy](https://github.com/anueves1/USpringDocs/wiki/TransformCopy)
