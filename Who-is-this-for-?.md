@@ -1,4 +1,4 @@
-USpring is a system designed with programmers in mind, it is in no way built to be used by people who aren't experienced with programming.
+_USpring_ is a system designed with programmers in mind, it is in no way built to be used by people who aren't experienced with programming.
 
 **Note :** You don't have to be an expert to use the system, it is in no way extremely complex, it is actually rather simple to setup, but in order for you to actually be able to build anything with the system, you do need to code.
 
