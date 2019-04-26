@@ -1,11 +1,11 @@
 ## What is it ? 
 
-The _Rotator_ is a component that allows the addition of spring physics to an entity's rotation, the way it does this is by taking a velocity and using it to calculate the desired result. In the case of this specific component, the result will always be applied to the rotation of the entity it acts on.
+The three main components, previously mentioned in the [Overview](https://github.com/anueves1/USpringDocs/wiki/Overview) are components that allow you to transform a simple object into a springed one, the way they do this is by taking in a velocity as an input, and giving you a result that is applied to the corresponding property the component acts on.
 
-A _Rotator_ has two main fields that you can tweak :
-* **Stiffness :** Determines how rigidly the rotation will behave. The smaller the value, the more rigid it will be, and if the value is set to 1, the velocity added to the component will never reset, thus effectively not acting like a spring.
+Every component has two main fields that you can tweak :
+* **Stiffness :** Determines how rigidly the it will behave. The smaller the value, the more rigid it will be, and if the value is set to 1, the velocity added to the component will never reset, thus effectively not acting like a spring.
 
-* **Damping :** Determines the amount of velocity as the object approaches its rest state, that is to say, it determines how smooth the object will go back to its initial rotation. The smaller this value is, the smoother it will be, and if set to 0, the spring won't work.
+* **Damping :** Determines the amount of velocity as the object approaches its rest state, that is to say, it determines how smooth the object will go back to its initial value. The smaller this value is, the smoother it will be, and if set to 0, the spring won't work.
 
 There is however another field that the component has, and that is the **Constraint**, this value will determine the maximum velocity that can be applied to an object. It is useful in cases where you will be constantly applying velocity, but want to make sure it doesn't go above a certain value.
 
