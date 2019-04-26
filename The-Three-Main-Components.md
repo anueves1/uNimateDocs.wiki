@@ -11,7 +11,15 @@ There is however another field that the component has, and that is the **Constra
 
 ## API ? 
 
-The _Rotator_ component has a couple of very important functions that are used when dealing with the asset : 
+Every component has a couple of very important functions that are used when dealing with the asset : 
 
-* **AddVelocity() :** This is the most important function, and all three of the main components of USpring have it, it is the function that allows you to add a specific velocity to the components.
+* **AddVelocity(float3 value) :** This is the most important function, it allows you to add a specific velocity. It takes in a float3 as an argument, this will be the value of the velocity that you will be adding.
+
+* **UpdateStiffness(float value) :** This function allows you to update the stiffness of a specific component at runtime, this is very useful when wanting to have different effects while still using the same component.
+
+* **UpdateDamping(float value) :** This function allows you to update the damping of a specific component at runtime, this is very useful when wanting to have different effects while still using the same component.
+
+* **UpdateConstraint(float value) :** This function allows you to update the constraint of a specific component at runtime, this is very useful when wanting to have different effects while still using the same component.
+
+* **UpdateSettings(float stiffness, float damping, float constraint = 0) :** This function allows you to update all of the settings of a specific component at runtime, this is very useful when wanting to have different effects while still using the same component.
 
