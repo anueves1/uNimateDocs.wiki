@@ -1,6 +1,8 @@
-Here you will find some of the basic tutorials that will teach you how to work with USpring.
+Here you will find some of the basic tutorials that will teach you how to work with _USpring_.
 
-**Note** : The demos are also a good place to check if you want to learn more.
+**Note :** The demos are also a good place to check if you want to learn more.
+
+**Note :** You can also find the final scene for any of these tutorials inside of the _USpring_ asset, the directory is **"USpring\Samples\Tutorials\"**
 
 ## How to create a simple spring ? 
 
