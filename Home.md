@@ -15,7 +15,5 @@ That said, we have provided some samples for you to look at, you can find the in
 *   [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
 
 ## Components : 
-*  [Rotator](https://github.com/anueves1/USpringDocs/wiki/Rotator)
-*  [Translator](https://github.com/anueves1/USpringDocs/wiki/Translator)
-*  [Scaler](https://github.com/anueves1/USpringDocs/wiki/Scaler)
+* [The Three Main Components](https://github.com/anueves1/USpringDocs/wiki/The-three-main-components)
 *  [Transform Copy](https://github.com/anueves1/USpringDocs/wiki/TransformCopy)
