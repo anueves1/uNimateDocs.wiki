@@ -15,5 +15,5 @@ That said, we have provided some samples for you to look at, you can find the in
 *   [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
 
 ## Components : 
-* [The Three Main Components](https://github.com/anueves1/USpringDocs/wiki/The-three-main-components)
+* [The Three Main Components](https://github.com/anueves1/USpringDocs/wiki/The-Three-Main-Components)
 *  [Transform Copy](https://github.com/anueves1/USpringDocs/wiki/TransformCopy)
