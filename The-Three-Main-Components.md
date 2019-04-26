@@ -11,7 +11,8 @@ There is however another field that the component has, and that is the **Constra
 
 ## API ? 
 
-Every component has a couple of very important functions that are used when dealing with the asset : 
+Every component has a couple of very important functions that are used when dealing with the 
+asset : 
 
 * **AddVelocity(float3 value) :** This is the most important function, it allows you to add a specific velocity. It takes in a float3 as an argument, this will be the value of the velocity that you will be adding.
 
