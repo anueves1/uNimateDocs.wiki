@@ -5,8 +5,6 @@ It contains 3 main components that will help you :
 * Rotator
 * Scaler
 
-More information on what these components do, and their API can be found in the [**The Three Main Components**](https://github.com/anueves1/USpringDocs/wiki/The-Three-Main-Components).
-
 The properties each of these components change are the reason why the component's are named the way they are. Just for the sake of clarifying, here is what property each component acts on : 
 * Translator - Position
 * Rotator - Rotation
