@@ -12,4 +12,4 @@ The properties each of these components change are the reason why the component'
 
 For your springed objects, you are able to use a combination of these components, or just a single one, this will allow you to achieve your desired results. 
 
-Each of these components contains a set of variables that allow for the easy tweaking of the result, you can check what these values are and what they do in the **Samples** folder of the project, or, you can also go to each of the components Wiki page.
+Each of these components contains a set of variables that allow for the easy tweaking of the result, you can check what these values are and what they do in the **Samples** folder of the project, or, you can also go to [The Three Main Components](https://github.com/anueves1/USpringDocs/wiki/The-Three-Main-Components).
