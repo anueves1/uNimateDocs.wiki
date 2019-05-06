@@ -1,6 +1,8 @@
 ## What is it ? 
 
-The three main components, previously mentioned in the [Overview](https://github.com/anueves1/USpringDocs/wiki/Overview) are components that allow you to transform a simple object into a springed one, the way they do this is by taking in a velocity as an input, and giving you a result that is applied to the corresponding property the component acts on.
+The three main components, previously mentioned in the [Overview](https://github.com/anueves1/USpringDocs/wiki/Overview) are components that allow you to transform a simple object into a procedurally animated one, the way they do this is by taking in a velocity as an input, and giving you a result that is applied to the corresponding property the component acts on.
+
+These components allow the simple creation of procedural animations by using a spring system!
 
 Every component has two main fields that you can tweak :
 * **Stiffness :** Determines how rigidly the spring for the desired property will behave. The smaller the value, the more rigid it will be, and if the value is set to 1, the velocity added to the component will never reset, thus effectively not acting like a spring.
