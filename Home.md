@@ -6,14 +6,13 @@
 *   [Tutorials](https://github.com/anueves1/USpringDocs/wiki/Tutorials)
 
 ## Main Components: 
-*  [Springs](https://github.com/anueves1/USpringDocs/wiki/The-Three-Main-Components)
-*  [Appliers]()
-*  [First Person]()
-*  [Interactables]()
+*  [Springs](https://github.com/anueves1/uNimateDocs/wiki/Springs)
+*  [Appliers](https://github.com/anueves1/uNimateDocs/wiki/Appliers)
+*  [First Person](https://github.com/anueves1/uNimateDocs/wiki/First-Person)
+*  [Interactables](https://github.com/anueves1/uNimateDocs/wiki/Interactables)
 
 ## Procedural Character Hits Components:
-*  [Procedural Manager]()
-*  [uProceduralController]()
+*  [Procedural Manager](https://github.com/anueves1/uNimateDocs/wiki/Procedural-Manager)
 
 ## Other Components:
 *  [Children Entity Buffer]()
