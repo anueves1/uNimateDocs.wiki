@@ -12,7 +12,7 @@ There are currently 2 applier components:
 
 ## Applier Utilities
 
-* **Collision Force Applier :** This component detects if a collision has happened to the object that it is attached to, and if so, it makes a **Force Applier ** component apply it's values.
+* **Collision Force Applier :** This component detects if a collision has happened to the object that it is attached to, and if so, it makes a **Force Applier** component apply it's values.
 
 ## Force Applier API:
 
