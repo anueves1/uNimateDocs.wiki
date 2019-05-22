@@ -13,3 +13,11 @@ There are currently 2 applier components:
 ## Applier Utilities
 
 * **Collision Force Applier :** This component detects if a collision has happened to the object that it is attached to, and if so, it makes a ** Force Applier ** component apply it's values.
+
+## Force Applier API:
+
+* **ToggleApply() :** This function allows you to turn on and off the applying of the forces from the force applier. This function can only be used if the apply mode is set to "Code" or "Once".
+
+* **ToggleApplyWithDirection() :** This function allows you to turn on and off the applying of the forces, and also provide the applier with a direction to set the forces in. This function doesn't do anything to the properties that do not have their ApplyType set to "Directional".
+
+* **SetApply(bool newValue) :** This function alllows you to set whether the applier should be applying its forces or not at any given moment. It cannot be used unless the apply mode is set to "Code" or "Once"
