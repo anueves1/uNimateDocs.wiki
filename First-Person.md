@@ -12,6 +12,6 @@ You can try the demo out in the Scenes folder, its name is "First Person Demo".
 * **Strafe :** Tilts the camera/weapon when the player moves.
 * **Offset :** Moves and rotates the camera/weapon in the correct position/rotation that the current player's state requires.
 * **Lean :** Moves and rotates the camera/weapon when leaning input is applied to simulate a person leaning. (Q/E)
-* **Movement Data :** C
-* **Shoot :**
-* **Shoot Continuous :**
+* **Movement Data :** Contains different values that can be changed to make the other component look different based on the player's state. It also has the player's current state.
+* **Shoot :** Recreates the effect of shooting a weapon.
+* **Shoot Continuous :** Allows the weapon/camera to keep adding forces until a specific point is reached, this simulates the recoil.
