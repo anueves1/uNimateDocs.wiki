@@ -16,7 +16,7 @@
 *  [Procedural Character Setup Window](https://github.com/anueves1/uNimateDocs/wiki/Procedural-Character-Setup-Window)
 
 ## Other Components:
-*  [Children Entity Buffer]()
+*  [Children Entity Buffer](https://github.com/anueves1/uNimateDocs/wiki/Children-Entity-Buffer)
 *  [Transform Copy](https://github.com/anueves1/USpringDocs/wiki/TransformCopy)
 
 If there is anything that you don't understand, or that you need help with, be sure to [Contact Me!](https://github.com/anueves1/USpringDocs/wiki/Contact-Me)
