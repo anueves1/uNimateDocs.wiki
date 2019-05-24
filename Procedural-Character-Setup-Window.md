@@ -2,4 +2,4 @@ This window is designed to make the creation of procedurally animated characters
 
 You can find the window in the "Tools/uNimate/Setup/Procedural Character Hits" menu.
 
-This is how the current window looks like:![](file:///C:/Users/tavip/Pictures/SetupWindow.PNG)
+This is how the current window looks like:![Koko](file:///C:/Users/tavip/Pictures/SetupWindow.PNG)
