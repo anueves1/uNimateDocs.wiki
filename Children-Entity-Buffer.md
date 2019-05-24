@@ -1,1 +1,1 @@
-s
+The children entity buffer is an ECS buffer component that is used by uNimate in order to find all the entities that are parented to a certain GameObject. It also allows us to query trough them and find entities that have specific components attached!
