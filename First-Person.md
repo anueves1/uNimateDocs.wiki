@@ -1,6 +1,6 @@
 The first person components are a set of components that allow you to make a fps game that looks and feels good without using any kind of animations, everything is done procedurally!
 
-You can try the demo out in the Scenes folder, its name is "First Person Demo".
+You can try the demo out in the Scenes folder by opening the "First Person Demo" scene.
 
 ## Components
 
