@@ -11,8 +11,9 @@
 *  [First Person](https://github.com/anueves1/uNimateDocs/wiki/First-Person)
 *  [Interactables](https://github.com/anueves1/uNimateDocs/wiki/Interactables)
 
-## Procedural Character Hits Components:
+## Procedural Characters:
 *  [Procedural Manager](https://github.com/anueves1/uNimateDocs/wiki/Procedural-Manager)
+*  [Procedural Character Setup Window]()
 
 ## Other Components:
 *  [Children Entity Buffer]()
