@@ -6,6 +6,6 @@ Here you will find some of the basic tutorials that will teach you how to work w
 
 This tutorial covers how the applier components work, and walks you trough setting up some objects using them.
 
-## [Setting up a procedural hit character]()
+## [Setting up a procedural hit character](https://youtu.be/yR3fN3ne_bg)
 
 This tutorial walks you trough setting up a character that can procedurally react to hits coming from the first person weapon's shots.
