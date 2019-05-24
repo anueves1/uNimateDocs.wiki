@@ -2,7 +2,7 @@ Here you will find some of the basic tutorials that will teach you how to work w
 
 **Note :** The demos are also a good place to check if you want to learn more.
 
-## [Appliers]()
+## [Appliers](https://youtu.be/D-oSXKRH_lA)
 
 This tutorial covers how the applier components work, and walks you trough setting up some objects using them.
 
