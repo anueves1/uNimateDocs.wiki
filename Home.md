@@ -13,7 +13,7 @@
 
 ## Procedural Characters:
 *  [Procedural Manager](https://github.com/anueves1/uNimateDocs/wiki/Procedural-Manager)
-*  [Procedural Character Setup Window]()
+*  [Procedural Character Setup Window](https://github.com/anueves1/uNimateDocs/wiki/Procedural-Character-Setup-Window)
 
 ## Other Components:
 *  [Children Entity Buffer]()
